@@ -195,18 +195,13 @@ def build_index():
         <a class="btn btn-ghost" href="cases/">강의 · 컨설팅 사례</a>
       </div>
       <div class="hero-stats">
-        <div><b>1/10</b><span>일반 외주 대비 개발 비용</span></div>
+        <div><b>반값 이하</b><span>일반 외주 견적 대비 개발 비용</span></div>
         <div><b>월 10만원</b><span>운영 대행 기본 요금</span></div>
         <div><b>{len(CASES)}건</b><span>2026 기업 강의 · 컨설팅</span></div>
       </div>
     </div>
     <div class="hero-art">
-      <figure class="hero-video">
-        <video autoplay muted loop playsinline preload="metadata" poster="assets/video/robintech-ad-poster.jpg" width="720" height="1280" aria-label="로빈테크 소개 광고 영상 (35초, 자막 포함)">
-          <source src="assets/video/robintech-ad.mp4" type="video/mp4">
-        </video>
-        <button class="video-sound" type="button" aria-pressed="false"><span class="ic" aria-hidden="true">🔇</span><span class="lbl">소리 켜기</span></button>
-      </figure>
+      <img class="mascot" src="assets/img/logo-mark.png" alt="안경을 쓴 로빈 새 — 로빈테크 마스코트" width="431" height="458">
     </div>
   </div>
 </section>
@@ -230,7 +225,7 @@ def build_index():
         <span class="tag">맞춤형 소프트웨어 개발</span>
         <h3>ax</h3>
         <a class="url" href="https://ax.robin-cloud.com" target="_blank" rel="noopener">ax.robin-cloud.com ↗</a>
-        <div class="badge-row"><span class="badge indigo">일반 외주 견적의 1/10</span></div>
+        <div class="badge-row"><span class="badge indigo">일반 외주 견적의 반값 이하</span></div>
         <p class="desc">업무에 꼭 맞는 소프트웨어와 AI 에이전트를 만듭니다. 기술 용어를 몰라도 괜찮아요. 필요한 것을 설명해 주시면 스펙과 견적을 제안하고, 승인하면 바로 개발을 시작합니다.</p>
         <div class="steps">
           <div><p style="margin:0"><b>의뢰</b><span>필요한 소프트웨어를 편하게 설명</span></p></div>
@@ -282,21 +277,21 @@ def build_index():
   <div class="container">
     <div class="section-head center">
       <span class="eyebrow">Pricing</span>
-      <h2>개발은 1/10, 운영은 쓴 만큼</h2>
+      <h2>개발은 반값 이하, 운영은 쓴 만큼</h2>
       <p>AI 에이전트 기반 개발 체계와 자체 클라우드로 비용 구조를 바꿨습니다. 개발비는 낮추고, 운영비는 서비스 규모에 맞춰 정직하게 받습니다.</p>
     </div>
     <div class="pricing">
       <article class="price-card featured reveal">
         <span class="ribbon">Robin Cloud 이용 시</span>
         <span class="kicker">ax · 맞춤형 소프트웨어 개발</span>
-        <h3>일반 외주 견적의 1/10</h3>
-        <div class="price-big"><b>1/10</b><span>개발 비용</span></div>
+        <h3>일반 외주 견적의 반값 이하</h3>
+        <div class="price-big"><b>반값 이하</b><span>개발 비용</span></div>
         <p class="price-note">일반적인 외주 개발 견적 기준으로, Robin Cloud에서 호스팅하는 조건으로 진행합니다.</p>
         <table class="compare">
           <thead><tr><th>일반 외주 견적</th><th>ax 진행 비용</th></tr></thead>
           <tbody>
-            <tr><td><span class="strike">약 1,000만원</span></td><td class="now">약 100만원</td></tr>
-            <tr><td><span class="strike">약 3,000만원</span></td><td class="now">약 300만원</td></tr>
+            <tr><td><span class="strike">약 1,000만원</span></td><td class="now">500만원 이하</td></tr>
+            <tr><td><span class="strike">약 3,000만원</span></td><td class="now">1,500만원 이하</td></tr>
           </tbody>
         </table>
         <ul class="fineprint" style="padding-left:18px;margin:0 0 24px">
@@ -326,7 +321,7 @@ def build_index():
     <div class="combo reveal">
       <div>
         <b>예: 3,000만원 규모 시스템이라면</b>
-        <p>개발 약 300만원 + 운영 기본 월 10만원으로 시작할 수 있습니다. 사용량이 늘어난 만큼만 일할로 추가됩니다.</p>
+        <p>개발 1,500만원 이하 + 운영 기본 월 10만원으로 시작할 수 있습니다. 사용량이 늘어난 만큼만 일할로 추가됩니다.</p>
       </div>
       <a class="btn btn-accent" href="#contact">문의하기</a>
     </div>
@@ -417,7 +412,7 @@ def build_index():
 </main>
 """
     html = head("로빈테크 RobinTech — 맞춤형 소프트웨어 개발과 운영, AI 교육",
-                "로빈테크는 맞춤형 소프트웨어와 AI 에이전트를 일반 외주의 1/10 비용으로 만들고, 자체 클라우드 Robin Cloud에서 운영까지 책임집니다. 기업 AI 코딩 교육 · 컨설팅.",
+                "로빈테크는 맞춤형 소프트웨어와 AI 에이전트를 일반 외주 견적의 반값 이하로 만들고, 자체 클라우드 Robin Cloud에서 운영까지 책임집니다. 기업 AI 코딩 교육 · 컨설팅.",
                 base) + header(base) + body + footer(base)
     (ROOT / "index.html").write_text(html, encoding="utf-8")
 
